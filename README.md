@@ -32,6 +32,7 @@
 |---|---|
 | 📰 [Cross-Verified News Prompt](https://github.com/alkaki412/Cross-Verified-News-Prompt) | An AI prompt that builds a daily news brief from stories confirmed by 3+ credible sources · 2,000+ LinkedIn views |
 | 📡 [Rumor Radar](https://github.com/alkaki412/Rumor-Radar-Prompt) | An AI fact-checking prompt: paste any WhatsApp message and get a color-coded verdict backed by credible sources |
+| 💳 [AI Budgeting Coach](https://github.com/alkaki412/AI-Budgeting-Coach) | An interactive AI prompt that turns your income and expenses into a monthly plan using the 50/30/20 rule |
 
 More projects from my AI diploma coming soon: data analysis, dashboards and machine-learning models.
 
