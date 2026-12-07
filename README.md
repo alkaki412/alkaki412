@@ -5,6 +5,8 @@
 **Field Operations & Infrastructure Professional → AI Enthusiast**
 📍 Jeddah, Saudi Arabia
 
+[🇸🇦 العربية](https://github.com/alkaki412/alkaki412/blob/main/README.ar.md) | 🇬🇧 English
+
 </div>
 
 ---
