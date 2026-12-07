@@ -27,8 +27,12 @@
 | Saudi Council of Engineers: Civil | Member |
 | Freelance Work Documents: Sales · Municipalities | Saudi Freelance Platform |
 
-### 🚀 Projects (coming soon)
-Projects from my AI diploma will be published here: data analysis, dashboards and machine-learning models.
+### 🚀 Projects
+| Project | What it does |
+|---|---|
+| 📰 [Cross-Verified News Prompt](https://github.com/alkaki412/Cross-Verified-News-Prompt) | An AI prompt that builds a daily news brief from stories confirmed by 3+ credible sources · 2,000+ LinkedIn views |
+
+More projects from my AI diploma coming soon: data analysis, dashboards and machine-learning models.
 
 ### 🤲 Volunteering
 Organized two editions of **Bastah Market** · Food Exhibition 2019, Jeddah · **Barq Team** volunteer during the Jeddah floods
